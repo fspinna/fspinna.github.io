@@ -72,13 +72,15 @@ The exam can be taken in one of two ways.
 
 In the written modality, the grade of the written exam is the starting grade for the oral exam.
 
+For the written exam, register on the official platform and come to the exam. If your written exam is sufficient, you can then book a slot for the oral: [first session](https://calendar.app.google/PdnenkJZ7eDw9wph8) or [second session](https://calendar.app.google/dAjaE1qrV9UWfVX47). In the **notes** of the booking form, write whether you take the written exam or the project; for groups, add the group ID and the names of all members.
+
 Some examples of old written exams: 
 - [2026-07-17](/assets/courses/text-analytics/documents/TXA_17-07_2526.pdf)
 - [2026-09-04](/assets/courses/text-analytics/documents/TXA_4_09_2526.pdf)
 
 > **Important:** from January 2027, all students (including those from previous years) must follow the current course guidelines and program.
 
-> **Important:** if you take the exam with the group project, you **must register** for the **written exam** of the session in which you want to take the oral, on the official platform, and write **"project track"** in the **notes** field. **Without registration, the exam cannot be recorded.** The date and time of the presentation are agreed separately with the teacher.
+> **Important:** if you take the exam with the group project, you **must register** for the **written exam** of the session in which you want to take the oral, on the official platform, and write **"project track"** in the **notes** field. **Without registration, the exam cannot be recorded.** Book a slot for your presentation: [first session](https://calendar.app.google/PdnenkJZ7eDw9wph8) or [second session](https://calendar.app.google/dAjaE1qrV9UWfVX47). For groups, one booking by the captain is enough. In the **notes** of the booking form, write whether you take the written exam or the project; for groups, add the group ID and the names of all members.
 
 ---
 
@@ -89,7 +91,7 @@ Some examples of old written exams:
 - **Topic:** a challenge (SemEval, EVALITA, Kaggle), a research paper, or your own proposal.
 - **Groups:** 1 to 3 students.
 - **Proposal deadline:** the project must be agreed with the teacher **by October 31st** (earlier is better).
-- **Final submission:** **7 days before** the date set for a regular exam session.
+- **Final submission:** **one week before** the date set for a regular exam session.
 - **Exam sessions:** first or second winter exam session (January to February 2027).
 - **Deliverables:**
   - a paper reporting on the activity (max 10 pages);
@@ -105,7 +107,7 @@ Some examples of old written exams:
 3. **Agree on the proposal** during office hours with the teacher, **by October 31st**.
 4. **Midterm update** during office hours with the teacher, to check how the project is going (November/December).
 5. **Write the report** with your results.
-6. **Final submission** of code and report, 7 days before the date of a regular exam session.
+6. **Final submission** of code and report, one week before the date of a regular exam session.
 7. **Oral exam**: project discussion and questions on the course topics (January to February 2027 exam sessions).
 
 ---
@@ -253,10 +255,10 @@ From 1 to 3 students. Register using the group [registration form](https://unipi
 The team captain handles all communication with the teacher on behalf of the group.
 
 **When is the submission deadline?**
-7 days before the date set for the regular exam session in which you want to take the oral.
+One week before the date set for the regular exam session in which you want to take the oral.
 
 **How do we register for the exam?**
-You **must register** for the **written exam** of the session in which you want to take the oral, on the official platform. The project replaces the written exam, but the registration is the same. When you register, write **"project track"** in the **notes** field: this way I know who actually comes to the written exam. **Without registration, the exam cannot be recorded.** The date and time of your presentation are agreed **separately** with the teacher. **Every member of the group presents**, together with the others: a 15-minute presentation, followed by the discussion and the individual questions.
+You **must register** for the **written exam** of the session in which you want to take the oral, on the official platform. The project replaces the written exam, but the registration is the same. When you register, write **"project track"** in the **notes** field: this way I know who actually comes to the written exam. **Without registration, the exam cannot be recorded.** Book a slot for your presentation: [first session](https://calendar.app.google/PdnenkJZ7eDw9wph8) or [second session](https://calendar.app.google/dAjaE1qrV9UWfVX47). For groups, one booking by the captain is enough. In the **notes** of the booking form, write whether you take the written exam or the project; for groups, add the group ID and the names of all members. **Every member of the group presents**, together with the others: a presentation of 15 minutes in total, followed by the discussion and the individual questions.
 
 **What do we submit?**
 A paper reporting on the activity (max 10 pages) and the Python code, with comments.
